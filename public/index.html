@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ride Along — Mindcase Staging Preview</title>
+  <meta name="description" content="Inspect homepage HTML and see which outside services and visitor-watching trackers ride along when a website opens.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./isu_tokens_v1.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <span class="badge">STAGING PREVIEW</span>
+        <strong>Ride Along</strong>
+        <span class="muted">by Intergalactic Services Unlimited</span>
+      </div>
+      <a class="studio-top" href="https://intergalacticunlimited.com/studio/">ISU Studio</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Mindcase Break the Feed Preview · Deterministic HTML Analyzer</p>
+      <h1>See who else loads when a website opens.</h1>
+      <p class="lead">Most websites quietly load third-party services when someone visits, and some of those services can watch what visitors do. Inspect a sample homepage snapshot or paste HTML below to see what rides along.</p>
+      <div class="notice-card" role="status">
+        <strong>Preview notice:</strong>
+        <span>This preview checks homepage HTML right in your browser using sample snapshots or HTML you paste below. Live website fetching and Mindcase tech-stack enrichment are turned off on this static preview.</span>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="inspect-h">
+      <h2 id="inspect-h">1. Load a Sample Snapshot or Paste Homepage HTML</h2>
+      <div class="samples" id="samples">
+        <button type="button" class="btn-chip" data-sample="minimal">Clean Reference (wikipedia.org)</button>
+        <button type="button" class="btn-chip" data-sample="publisher">Ad-Heavy Publisher (news-sample.org)</button>
+        <button type="button" class="btn-chip" data-sample="commerce">E-Commerce Storefront (shop-sample.org)</button>
+      </div>
+      <form id="inspect-form" class="inspect-form" novalidate>
+        <label for="site-in">Site domain</label>
+        <input id="site-in" type="text" value="news-sample.org" maxlength="120" autocomplete="off">
+        <label for="html-in">Homepage HTML source</label>
+        <textarea id="html-in" rows="7" spellcheck="false"></textarea>
+        <div class="actions">
+          <button type="submit" class="btn-primary">Analyze HTML</button>
+          <button type="button" id="btn-copy-json" class="btn-secondary">Copy Snapshot JSON</button>
+          <button type="button" id="btn-download-json" class="btn-secondary">Download JSON</button>
+        </div>
+      </form>
+      <p id="status" class="muted status-line" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="result" class="panel snapshot" aria-labelledby="card-site">
+      <p id="stale-note" class="stale-note" hidden>Showing the previous result.</p>
+      <div class="card-head">
+        <div>
+          <p class="kicker">Ride Along Snapshot</p>
+          <h2 id="card-site">news-sample.org</h2>
+        </div>
+        <span class="pill-live">Offline Analyzer</span>
+      </div>
+      <p id="card-headline" class="headline"></p>
+      <dl class="stats">
+        <div class="stat"><dt>Can watch visitors</dt><dd id="stat-watch">0</dd></div>
+        <div class="stat"><dt>Known outside services</dt><dd id="stat-known">0</dd></div>
+        <div class="stat"><dt>Other outside hosts</dt><dd id="stat-other">0</dd></div>
+      </dl>
+      <div id="groups" class="groups"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>Ride Along by Intergalactic Services Unlimited · Staging preview only · No session replay or ad trackers.</p>
+      <p><a href="https://intergalacticunlimited.com/studio/">See more from ISU Studio</a></p>
+    </div>
+  </footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

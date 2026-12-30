@@ -1,0 +1,2 @@
+/* Brand design tokens v1 */
+:root{ --navy:#0b1630; --navy-deep:#070d1c; --orange:#f08c2e; --orange-hot:#ffb15a; --orange-deep:#d4741c; --ink:#f5f7fb; --silver:#c9d3e2; --muted:#93a1b8; --teal:#0d7e6c; --line:rgba(228,234,244,.14); --line-strong:rgba(228,234,244,.32); --glow-orange:rgba(240,140,46,.16); --glow-blue:rgba(90,130,220,.14); }
